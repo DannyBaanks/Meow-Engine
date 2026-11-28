@@ -8,7 +8,7 @@ El gato más innecesariamente sobre-ingenierizado del mundo.
 
 > **¿Por qué?** Podíamos. · **¿Qué hace?** Hace un gato. · **¿40 lenguajes?** Sí.
 
-Parte de la **Suite Experimental y Creativa v2.0** del ecosistema Malbolge e ISyCo.
+Parte de la **Suite Experimental y Creativa v2.0** del ecosistema Malbolge.
 
     python meow.py --tournament
 
