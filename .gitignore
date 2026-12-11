@@ -11,3 +11,4 @@ target/
 languages/scala/.bsp/
 languages/scala/.scala-build/
 
+/.isymcp-duet
