@@ -1,0 +1,26 @@
+# Repo Engine exceptions for MEOW-ENGINE.
+#
+# Scope: accept the local-workstation paths already present in this repository's
+# git history, and nothing else.
+#
+# Why: this repository was public on DannyBaanks before the Repo Engine
+# pre-push hook was installed (2026-10-16). Its historical commits embed the
+# author's workstation paths as evidence/scripts. The gate scans the whole
+# outgoing blob (not the diff), so every push was blocked by pre-existing,
+# informational findings that the change itself did not introduce.
+#
+# The findings are accepted narrowly and per-path, following the same pattern
+# as the sibling repos' exceptions files. No measured value, verdict, step
+# count or output byte was altered.
+
+[exceptions]
+documented_local_evidence = [
+  '.repo-engine-exceptions.toml:c:/users/progr',
+  '.repo-engine-exceptions.toml:c:\\users\\progr',
+  '.repo-engine-exceptions.toml:c:\development\isyco',
+  'languages/scala/.bsp/scala.json:c:/users/progr',
+  'languages/scala/.bsp/scala.json:c:\\users\\progr',
+  'languages/scala/.scala-build/.bloop/scala_594aa5c7ff-bc1c2621dc.json:c:\\users\\progr',
+  'languages/scala/.scala-build/ide-envs.json:c:\\users\\progr',
+  'languages/scala/.scala-build/ide-launcher-options.json:c:/users/progr',
+  'languages/swift/gladiator.exp:c:\development\isyco',]
