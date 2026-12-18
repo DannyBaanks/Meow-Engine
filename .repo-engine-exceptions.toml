@@ -17,10 +17,9 @@
 documented_local_evidence = [
   '.repo-engine-exceptions.toml:c:/users/progr',
   '.repo-engine-exceptions.toml:c:\\users\\progr',
-  '.repo-engine-exceptions.toml:c:\development\isyco',
   'languages/scala/.bsp/scala.json:c:/users/progr',
   'languages/scala/.bsp/scala.json:c:\\users\\progr',
   'languages/scala/.scala-build/.bloop/scala_594aa5c7ff-bc1c2621dc.json:c:\\users\\progr',
   'languages/scala/.scala-build/ide-envs.json:c:\\users\\progr',
   'languages/scala/.scala-build/ide-launcher-options.json:c:/users/progr',
-  'languages/swift/gladiator.exp:c:\development\isyco',]
+]
